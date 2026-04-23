@@ -1,0 +1,129 @@
+PARTE 1: Windows (CMD e PowerShell)
+📍 Cos’è il Prompt dei Comandi
+Il Prompt dei comandi (CMD) è un programma per eseguire comandi testuali.
+📌 Aprirlo:
+Win + R → scrivi cmd 
+Oppure usa:
+Windows PowerShell (più avanzato) 
+
+🔹 Comandi Base Windows
+📁 Gestione cartelle
+dir
+👉 Mostra file e cartelle
+cd NomeCartella
+👉 Entra in una cartella
+cd ..
+👉 Torna indietro
+mkdir NuovaCartella
+👉 Crea cartella
+rmdir NomeCartella
+👉 Elimina cartella
+
+📄 Gestione file
+copy file1.txt file2.txt
+👉 Copia file
+del file.txt
+👉 Cancella file
+ren vecchio.txt nuovo.txt
+👉 Rinomina file
+
+⚙️ Sistema
+cls
+👉 Pulisce lo schermo
+ipconfig
+👉 Mostra configurazione rete
+tasklist
+👉 Lista processi
+taskkill /IM nome.exe /F
+👉 Termina processo
+
+🌐 Rete
+ping google.com
+👉 Test connessione
+netstat
+👉 Connessioni attive
+
+🍎 PARTE 2: Mac (Terminale)
+📍 Cos’è il Terminale
+Il terminale su Mac è simile a Linux.
+📌 Si chiama:
+Terminal 
+Aprirlo:
+Spotlight (Cmd + Spazio) → scrivi Terminal 
+
+🔹 Comandi Base Mac
+📁 Gestione cartelle
+ls
+👉 Lista file
+cd cartella
+👉 Entra
+cd ..
+👉 Torna indietro
+mkdir nuova_cartella
+👉 Crea cartella
+rm -r cartella
+👉 Elimina cartella
+
+📄 Gestione file
+cp file1.txt file2.txt
+👉 Copia
+mv file.txt nuova_posizione
+👉 Sposta o rinomina
+rm file.txt
+👉 Cancella file
+type nul > nome file
+👉 creare file
+
+
+
+⚙️ Sistema
+clear
+👉 Pulisce terminale
+top
+👉 Processi attivi
+ps aux
+👉 Lista processi completa
+kill PID
+👉 Termina processo
+
+🌐 Rete
+ping google.com
+ifconfig
+👉 Configurazione rete
+
+⚖️ DIFFERENZE PRINCIPALI
+Funzione
+Windows
+Mac
+Lista file
+dir
+ls
+Cancella file
+del
+rm
+Copia
+copy
+cp
+Terminale
+CMD / PowerShell
+Terminal
+Sistema base
+Proprietario
+Unix/Linux-like
+
+🎯 Esercizi (stile verifica)
+📝 Esercizio 1
+Crea una cartella chiamata Scuola e dentro:
+un file studenti.txt
+
+echo "# Prova1" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/catalinabirsan1997-oss/Prova1.git
+git push -u origin main
+
+git remote add origin https://github.com/catalinabirsan1997-oss/Prova1.git
+git branch -M main
+git push -u origin main
